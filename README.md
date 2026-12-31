@@ -34,7 +34,12 @@ Illinois Family Dentistry presents the practice through service information, doc
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js"> &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="36" height="36" alt="React"> &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS"> &nbsp;
+<img src="https://cdn.simpleicons.org/gsap/88CE02" width="36" height="36" alt="GSAP" title="GSAP"> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/framermotion/framermotion-original.svg" width="36" height="36" alt="Framer Motion" title="Framer Motion"> &nbsp;
+<img src="https://lenis.darkroom.engineering/favicon.ico" width="36" height="36" alt="Lenis" title="Lenis"> &nbsp;
+<img src="https://cdn.simpleicons.org/swiper/6332F6" width="36" height="36" alt="Swiper" title="Swiper"> &nbsp;
+<img src="https://cdn.simpleicons.org/lucide/F56565" width="36" height="36" alt="Lucide React" title="Lucide React">
 </p>
 
 **Next.js 16 / React 19 / TypeScript / Tailwind CSS 4 / GSAP / Framer Motion / Lenis / Swiper / Lucide React**
