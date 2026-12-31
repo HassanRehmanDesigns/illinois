@@ -50,4 +50,6 @@ Service pages, doctor profiles, and supporting resources create a clear route fr
 
 ---
 
-<p align="center"><strong>Illinois Family Dentistry</strong><br>Services, people, and practice information in one connected website.</p>
+<h2 align="center"><strong>Illinois Family Dentistry</strong></h2>
+
+<p align="center">Services, people, and practice information in one connected website.</p>
