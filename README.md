@@ -1,6 +1,6 @@
 <div align="center">
 
-### Illinois Family Dentistry
+<img src="./docs/illinois-logo.webp" width="300" alt="Illinois Family Dentistry">
 
 **A welcoming digital experience for family dental care.**
 

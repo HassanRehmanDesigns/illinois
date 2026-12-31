@@ -26,3 +26,6 @@ next-env.d.ts
 *.webm
 .DS_Store
 Thumbs.db
+
+# Original logo used by the README.
+!docs/illinois-logo.webp
