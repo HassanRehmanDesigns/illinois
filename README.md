@@ -10,11 +10,11 @@ A responsive practice website connecting patients with dental services, the care
 
 ---
 
-## The Experience
+### The Experience
 
 Illinois Family Dentistry presents the practice through service information, doctor profiles, team introductions, and an office tour. Patients can explore their options, find answers to common questions, and access practical information before contacting the office.
 
-## Website Highlights
+### Website Highlights
 
 <table width="100%">
 <thead><tr><th align="left" width="300">Experience</th><th align="left" width="1000">What visitors can explore</th></tr></thead>
@@ -28,7 +28,7 @@ Illinois Family Dentistry presents the practice through service information, doc
 </tbody>
 </table>
 
-## Technology
+### Technology
 
 <p>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js"> &nbsp;
@@ -44,7 +44,7 @@ Illinois Family Dentistry presents the practice through service information, doc
 
 **Next.js 16 / React 19 / TypeScript / Tailwind CSS 4 / GSAP / Framer Motion / Lenis / Swiper / Lucide React**
 
-## Designed Around Patient Discovery
+### Designed Around Patient Discovery
 
 Service pages, doctor profiles, and supporting resources create a clear route from learning about the practice to finding the relevant contact details. Shared navigation and consistent visual styling connect the experience across pages.
 
