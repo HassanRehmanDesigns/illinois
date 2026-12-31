@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #5FCAEF;
+    --bg-dark: #000000;
+
+    --text-primary: #000000;
+    --text-dark: #000000;
+    --text-light: #FFFFFF;
+
+    --brand-blue: #43ACE0;
+    --brand-blue-light: #5FCAEF;
+    --brand-peach: #F4A261;
+    --brand-black: #000000;
+
+    --border-subtle: rgba(67, 172, 224, 0.15);
+    --border-light: rgba(255, 255, 255, 0.2);
+  }
+
+  html {
+    background-color: var(--bg-primary);
+    color: var(--text-body);
+    scroll-behavior: auto;
+    font-family: var(--font-sans), system-ui, sans-serif;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-body);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  h1, h2, h3, .font-serif-editorial {
+    font-family: var(--font-serif), system-ui, sans-serif;
+    font-weight: 700;
+  }
+
+  .font-script {
+    font-family: var(--font-script), cursive;
+  }
+}
+
+/* Hide scrollbar completely across Chrome, Safari, Opera */
+::-webkit-scrollbar {
+  display: none;
+  width: 0px;
+  height: 0px;
+  background: transparent;
+}
+
+/* Lenis Smooth Scrolling */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Custom Selection */
+::selection {
+  background: #43ACE0;
+  color: #FFFFFF;
+}
+
+/* Slow, Ultra-Smooth Marquee Animation */
+@keyframes marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-33.3333%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee 55s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
