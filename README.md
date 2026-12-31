@@ -2,7 +2,7 @@
 
 <img src="./docs/illinois-logo.webp" width="300" alt="Illinois Family Dentistry">
 
-**A welcoming digital experience for family dental care.**
+<h3 align="center">A welcoming digital experience for family dental care.</h3>
 
 A responsive practice website connecting patients with dental services, the care team, office information, and contact options.
 
